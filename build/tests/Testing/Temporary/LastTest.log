@@ -1,0 +1,2767 @@
+Start testing: Jan 29 15:56 UTC
+----------------------------------------------------------
+1/94 Testing: malloc_1.Sanity
+1/94 Test: malloc_1.Sanity
+Command: "/home/student/tests_for_hw4/build/tests/malloc_1_test" "Sanity"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_1.Sanity" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Sanity
+Randomness seeded to: 846941040
+===============================================================================
+All tests passed (2 assertions in 1 test case)
+
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_1.Sanity" end time: Jan 29 15:56 UTC
+"malloc_1.Sanity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/94 Testing: malloc_1.Check size
+2/94 Test: malloc_1.Check size
+Command: "/home/student/tests_for_hw4/build/tests/malloc_1_test" "Check size"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_1.Check size" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Check size
+Randomness seeded to: 402180547
+===============================================================================
+All tests passed (6 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_1.Check size" end time: Jan 29 15:56 UTC
+"malloc_1.Check size" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/94 Testing: malloc_1.0 size
+3/94 Test: malloc_1.0 size
+Command: "/home/student/tests_for_hw4/build/tests/malloc_1_test" "0 size"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_1.0 size" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: 0 size
+Randomness seeded to: 2755406726
+===============================================================================
+All tests passed (2 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_1.0 size" end time: Jan 29 15:56 UTC
+"malloc_1.0 size" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/94 Testing: malloc_1.Max size
+4/94 Test: malloc_1.Max size
+Command: "/home/student/tests_for_hw4/build/tests/malloc_1_test" "Max size"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_1.Max size" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Max size
+Randomness seeded to: 1081243776
+===============================================================================
+All tests passed (4 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_1.Max size" end time: Jan 29 15:56 UTC
+"malloc_1.Max size" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/94 Testing: malloc_2.Sanity
+5/94 Test: malloc_2.Sanity
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "Sanity"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.Sanity" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Sanity
+Randomness seeded to: 3542534979
+===============================================================================
+All tests passed (19 assertions in 1 test case)
+
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.Sanity" end time: Jan 29 15:56 UTC
+"malloc_2.Sanity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/94 Testing: malloc_2.Check size
+6/94 Test: malloc_2.Check size
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "Check size"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.Check size" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Check size
+Randomness seeded to: 1858466620
+===============================================================================
+All tests passed (33 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.Check size" end time: Jan 29 15:56 UTC
+"malloc_2.Check size" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/94 Testing: malloc_2.0 size
+7/94 Test: malloc_2.0 size
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "0 size"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.0 size" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: 0 size
+Randomness seeded to: 10564328
+===============================================================================
+All tests passed (13 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.0 size" end time: Jan 29 15:56 UTC
+"malloc_2.0 size" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/94 Testing: malloc_2.Max size
+8/94 Test: malloc_2.Max size
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "Max size"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.Max size" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Max size
+Randomness seeded to: 1139509341
+===============================================================================
+All tests passed (27 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.Max size" end time: Jan 29 15:56 UTC
+"malloc_2.Max size" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/94 Testing: malloc_2.free
+9/94 Test: malloc_2.free
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "free"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.free" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: free
+Randomness seeded to: 130013640
+===============================================================================
+All tests passed (59 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.free" end time: Jan 29 15:56 UTC
+"malloc_2.free" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/94 Testing: malloc_2.free 2
+10/94 Test: malloc_2.free 2
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "free 2"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.free 2" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: free 2
+Randomness seeded to: 1456045702
+===============================================================================
+All tests passed (59 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.free 2" end time: Jan 29 15:56 UTC
+"malloc_2.free 2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/94 Testing: malloc_2.free 3
+11/94 Test: malloc_2.free 3
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "free 3"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.free 3" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: free 3
+Randomness seeded to: 426485127
+===============================================================================
+All tests passed (59 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.free 3" end time: Jan 29 15:56 UTC
+"malloc_2.free 3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/94 Testing: malloc_2.Reuse
+12/94 Test: malloc_2.Reuse
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "Reuse"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.Reuse" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Reuse
+Randomness seeded to: 4212253325
+===============================================================================
+All tests passed (32 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.Reuse" end time: Jan 29 15:56 UTC
+"malloc_2.Reuse" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/94 Testing: malloc_2.Reuse two blocks
+13/94 Test: malloc_2.Reuse two blocks
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "Reuse two blocks"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.Reuse two blocks" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Reuse two blocks
+Randomness seeded to: 2003553255
+===============================================================================
+All tests passed (46 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.Reuse two blocks" end time: Jan 29 15:56 UTC
+"malloc_2.Reuse two blocks" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/94 Testing: malloc_2.Reuse two blocks reverse
+14/94 Test: malloc_2.Reuse two blocks reverse
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "Reuse two blocks reverse"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.Reuse two blocks reverse" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Reuse two blocks reverse
+Randomness seeded to: 137830988
+===============================================================================
+All tests passed (46 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.Reuse two blocks reverse" end time: Jan 29 15:56 UTC
+"malloc_2.Reuse two blocks reverse" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/94 Testing: malloc_2.Reuse two blocks both
+15/94 Test: malloc_2.Reuse two blocks both
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "Reuse two blocks both"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.Reuse two blocks both" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Reuse two blocks both
+Randomness seeded to: 2583400447
+===============================================================================
+All tests passed (46 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.Reuse two blocks both" end time: Jan 29 15:56 UTC
+"malloc_2.Reuse two blocks both" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/94 Testing: malloc_2.Reuse two blocks sizes small
+16/94 Test: malloc_2.Reuse two blocks sizes small
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "Reuse two blocks sizes small"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.Reuse two blocks sizes small" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Reuse two blocks sizes small
+Randomness seeded to: 582674937
+===============================================================================
+All tests passed (46 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.Reuse two blocks sizes small" end time: Jan 29 15:56 UTC
+"malloc_2.Reuse two blocks sizes small" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/94 Testing: malloc_2.Reuse two blocks sizes large
+17/94 Test: malloc_2.Reuse two blocks sizes large
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "Reuse two blocks sizes large"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.Reuse two blocks sizes large" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Reuse two blocks sizes large
+Randomness seeded to: 2235414892
+===============================================================================
+All tests passed (46 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.Reuse two blocks sizes large" end time: Jan 29 15:56 UTC
+"malloc_2.Reuse two blocks sizes large" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/94 Testing: malloc_2.scalloc
+18/94 Test: malloc_2.scalloc
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "scalloc"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.scalloc" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc
+Randomness seeded to: 1915788218
+===============================================================================
+All tests passed (51 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.scalloc" end time: Jan 29 15:56 UTC
+"malloc_2.scalloc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/94 Testing: malloc_2.scalloc taint
+19/94 Test: malloc_2.scalloc taint
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "scalloc taint"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.scalloc taint" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc taint
+Randomness seeded to: 121418891
+===============================================================================
+All tests passed (232 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.scalloc taint" end time: Jan 29 15:56 UTC
+"malloc_2.scalloc taint" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/94 Testing: malloc_2.scalloc 0 size
+20/94 Test: malloc_2.scalloc 0 size
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "scalloc 0 size"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.scalloc 0 size" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc 0 size
+Randomness seeded to: 2780533865
+===============================================================================
+All tests passed (21 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.scalloc 0 size" end time: Jan 29 15:56 UTC
+"malloc_2.scalloc 0 size" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/94 Testing: malloc_2.scalloc Max size num
+21/94 Test: malloc_2.scalloc Max size num
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "scalloc Max size num"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.scalloc Max size num" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc Max size num
+Randomness seeded to: 2389755878
+===============================================================================
+All tests passed (27 assertions in 1 test case)
+
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.scalloc Max size num" end time: Jan 29 15:56 UTC
+"malloc_2.scalloc Max size num" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/94 Testing: malloc_2.scalloc Max size size
+22/94 Test: malloc_2.scalloc Max size size
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "scalloc Max size size"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.scalloc Max size size" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc Max size size
+Randomness seeded to: 3215288301
+===============================================================================
+All tests passed (27 assertions in 1 test case)
+
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.scalloc Max size size" end time: Jan 29 15:56 UTC
+"malloc_2.scalloc Max size size" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/94 Testing: malloc_2.scalloc Max size both
+23/94 Test: malloc_2.scalloc Max size both
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "scalloc Max size both"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.scalloc Max size both" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc Max size both
+Randomness seeded to: 1271623087
+===============================================================================
+All tests passed (35 assertions in 1 test case)
+
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.scalloc Max size both" end time: Jan 29 15:56 UTC
+"malloc_2.scalloc Max size both" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/94 Testing: malloc_2.realloc
+24/94 Test: malloc_2.realloc
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "realloc"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.realloc" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: realloc
+Randomness seeded to: 918115039
+===============================================================================
+All tests passed (36 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.realloc" end time: Jan 29 15:56 UTC
+"malloc_2.realloc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/94 Testing: malloc_2.realloc shrink
+25/94 Test: malloc_2.realloc shrink
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "realloc shrink"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.realloc shrink" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: realloc shrink
+Randomness seeded to: 208361645
+===============================================================================
+All tests passed (36 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.realloc shrink" end time: Jan 29 15:56 UTC
+"malloc_2.realloc shrink" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/94 Testing: malloc_2.srealloc Max size
+26/94 Test: malloc_2.srealloc Max size
+Command: "/home/student/tests_for_hw4/build/tests/malloc_2_test" "srealloc Max size"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_2.srealloc Max size" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc Max size
+Randomness seeded to: 2829984225
+===============================================================================
+All tests passed (35 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_2.srealloc Max size" end time: Jan 29 15:56 UTC
+"malloc_2.srealloc Max size" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/94 Testing: malloc_3.Challenge 0 - Memory Utilization
+27/94 Test: malloc_3.Challenge 0 - Memory Utilization
+Command: "/home/student/tests_for_hw4/build/tests/malloc_3_test" "Challenge 0 - Memory Utilization"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_3.Challenge 0 - Memory Utilization" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Challenge 0 - Memory Utilization
+Randomness seeded to: 2933280164
+===============================================================================
+All tests passed (44 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_3.Challenge 0 - Memory Utilization" end time: Jan 29 15:56 UTC
+"malloc_3.Challenge 0 - Memory Utilization" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/94 Testing: malloc_3.test all sizes
+28/94 Test: malloc_3.test all sizes
+Command: "/home/student/tests_for_hw4/build/tests/malloc_3_test" "test all sizes"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_3.test all sizes" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: test all sizes
+Randomness seeded to: 4098960751
+===============================================================================
+All tests passed (110 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_3.test all sizes" end time: Jan 29 15:56 UTC
+"malloc_3.test all sizes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/94 Testing: malloc_3.Finding buddies test
+29/94 Test: malloc_3.Finding buddies test
+Command: "/home/student/tests_for_hw4/build/tests/malloc_3_test" "Finding buddies test"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_3.Finding buddies test" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Finding buddies test
+Randomness seeded to: 954768249
+===============================================================================
+All tests passed (1420 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_3.Finding buddies test" end time: Jan 29 15:56 UTC
+"malloc_3.Finding buddies test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/94 Testing: malloc_3.multiple big allocs test
+30/94 Test: malloc_3.multiple big allocs test
+Command: "/home/student/tests_for_hw4/build/tests/malloc_3_test" "multiple big allocs test"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_3.multiple big allocs test" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: multiple big allocs test
+Randomness seeded to: 3982852030
+===============================================================================
+All tests passed (1396 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_3.multiple big allocs test" end time: Jan 29 15:56 UTC
+"malloc_3.multiple big allocs test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/94 Testing: malloc_3.srealloc test
+31/94 Test: malloc_3.srealloc test
+Command: "/home/student/tests_for_hw4/build/tests/malloc_3_test" "srealloc test"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_3.srealloc test" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc test
+Randomness seeded to: 222627859
+===============================================================================
+All tests passed (23 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_3.srealloc test" end time: Jan 29 15:56 UTC
+"malloc_3.srealloc test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/94 Testing: malloc_3.scalloc test
+32/94 Test: malloc_3.scalloc test
+Command: "/home/student/tests_for_hw4/build/tests/malloc_3_test" "scalloc test"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_3.scalloc test" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc test
+Randomness seeded to: 2523288019
+===============================================================================
+All tests passed (27 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_3.scalloc test" end time: Jan 29 15:56 UTC
+"malloc_3.scalloc test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/94 Testing: malloc_3.srealloc merges test
+33/94 Test: malloc_3.srealloc merges test
+Command: "/home/student/tests_for_hw4/build/tests/malloc_3_test" "srealloc merges test"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_3.srealloc merges test" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc merges test
+Randomness seeded to: 3262628764
+===============================================================================
+All tests passed (39 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_3.srealloc merges test" end time: Jan 29 15:56 UTC
+"malloc_3.srealloc merges test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/94 Testing: malloc_3.weird values
+34/94 Test: malloc_3.weird values
+Command: "/home/student/tests_for_hw4/build/tests/malloc_3_test" "weird values"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_3.weird values" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: weird values
+Randomness seeded to: 2893099261
+===============================================================================
+All tests passed (11 assertions in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_3.weird values" end time: Jan 29 15:56 UTC
+"malloc_3.weird values" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/94 Testing: malloc_4.Challenge 0 - Memory Utilization
+35/94 Test: malloc_4.Challenge 0 - Memory Utilization
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Challenge 0 - Memory Utilization"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Challenge 0 - Memory Utilization" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Challenge 0 - Memory Utilization
+Randomness seeded to: 3261372795
+===============================================================================
+All tests passed (44 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_4.Challenge 0 - Memory Utilization" end time: Jan 29 15:56 UTC
+"malloc_4.Challenge 0 - Memory Utilization" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/94 Testing: malloc_4.test all sizes
+36/94 Test: malloc_4.test all sizes
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "test all sizes"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.test all sizes" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: test all sizes
+Randomness seeded to: 2300390513
+===============================================================================
+All tests passed (110 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_4.test all sizes" end time: Jan 29 15:56 UTC
+"malloc_4.test all sizes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/94 Testing: malloc_4.Finding buddies test
+37/94 Test: malloc_4.Finding buddies test
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Finding buddies test"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Finding buddies test" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Finding buddies test
+Randomness seeded to: 1696569945
+===============================================================================
+All tests passed (1420 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_4.Finding buddies test" end time: Jan 29 15:56 UTC
+"malloc_4.Finding buddies test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/94 Testing: malloc_4.multiple big allocs test
+38/94 Test: malloc_4.multiple big allocs test
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "multiple big allocs test"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.multiple big allocs test" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: multiple big allocs test
+Randomness seeded to: 1467576548
+===============================================================================
+All tests passed (1396 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_4.multiple big allocs test" end time: Jan 29 15:56 UTC
+"malloc_4.multiple big allocs test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/94 Testing: malloc_4.srealloc test
+39/94 Test: malloc_4.srealloc test
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc test"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc test" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc test
+Randomness seeded to: 33586610
+===============================================================================
+All tests passed (23 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_4.srealloc test" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/94 Testing: malloc_4.scalloc test
+40/94 Test: malloc_4.scalloc test
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "scalloc test"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.scalloc test" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc test
+Randomness seeded to: 1890980982
+===============================================================================
+All tests passed (27 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_4.scalloc test" end time: Jan 29 15:56 UTC
+"malloc_4.scalloc test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/94 Testing: malloc_4.srealloc merges test
+41/94 Test: malloc_4.srealloc merges test
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc merges test"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc merges test" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc merges test
+Randomness seeded to: 2348446156
+===============================================================================
+All tests passed (39 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_4.srealloc merges test" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc merges test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/94 Testing: malloc_4.weird values
+42/94 Test: malloc_4.weird values
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "weird values"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.weird values" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: weird values
+Randomness seeded to: 1027431113
+===============================================================================
+All tests passed (11 assertions in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"malloc_4.weird values" end time: Jan 29 15:56 UTC
+"malloc_4.weird values" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/94 Testing: malloc_4.Reuse
+43/94 Test: malloc_4.Reuse
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Reuse"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Reuse" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Reuse
+Randomness seeded to: 1313523474
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Reuse
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:40
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:48: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Reuse" end time: Jan 29 15:56 UTC
+"malloc_4.Reuse" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/94 Testing: malloc_4.Reuse two blocks
+44/94 Test: malloc_4.Reuse two blocks
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Reuse two blocks"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Reuse two blocks" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Reuse two blocks
+Randomness seeded to: 3026074784
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Reuse two blocks
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:67
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:75: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Reuse two blocks" end time: Jan 29 15:56 UTC
+"malloc_4.Reuse two blocks" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/94 Testing: malloc_4.Reuse two blocks reverse
+45/94 Test: malloc_4.Reuse two blocks reverse
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Reuse two blocks reverse"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Reuse two blocks reverse" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Reuse two blocks reverse
+Randomness seeded to: 4070385576
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Reuse two blocks reverse
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:104
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:112: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Reuse two blocks reverse" end time: Jan 29 15:56 UTC
+"malloc_4.Reuse two blocks reverse" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/94 Testing: malloc_4.Reuse two blocks both
+46/94 Test: malloc_4.Reuse two blocks both
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Reuse two blocks both"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Reuse two blocks both" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Reuse two blocks both
+Randomness seeded to: 3475723174
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Reuse two blocks both
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:141
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:149: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Reuse two blocks both" end time: Jan 29 15:56 UTC
+"malloc_4.Reuse two blocks both" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/94 Testing: malloc_4.Reuse two blocks sizes small
+47/94 Test: malloc_4.Reuse two blocks sizes small
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Reuse two blocks sizes small"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Reuse two blocks sizes small" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Reuse two blocks sizes small
+Randomness seeded to: 2400347864
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Reuse two blocks sizes small
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:188
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:196: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Reuse two blocks sizes small" end time: Jan 29 15:56 UTC
+"malloc_4.Reuse two blocks sizes small" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/94 Testing: malloc_4.Reuse two blocks sizes small reversed
+48/94 Test: malloc_4.Reuse two blocks sizes small reversed
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Reuse two blocks sizes small reversed"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Reuse two blocks sizes small reversed" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Reuse two blocks sizes small reversed
+Randomness seeded to: 1103517025
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Reuse two blocks sizes small reversed
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:235
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:243: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  41 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Reuse two blocks sizes small reversed" end time: Jan 29 15:56 UTC
+"malloc_4.Reuse two blocks sizes small reversed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/94 Testing: malloc_4.Reuse two blocks sizes large
+49/94 Test: malloc_4.Reuse two blocks sizes large
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Reuse two blocks sizes large"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Reuse two blocks sizes large" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Reuse two blocks sizes large
+Randomness seeded to: 2938934802
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Reuse two blocks sizes large
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:282
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_reuse.cpp:290: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Reuse two blocks sizes large" end time: Jan 29 15:56 UTC
+"malloc_4.Reuse two blocks sizes large" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/94 Testing: malloc_4.scalloc
+50/94 Test: malloc_4.scalloc
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "scalloc"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.scalloc" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc
+Randomness seeded to: 1431503552
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+scalloc
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_scalloc.cpp:40
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_scalloc.cpp:52: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  33 == 1
+
+===============================================================================
+test cases:  1 |  0 passed | 1 failed
+assertions: 17 | 16 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.scalloc" end time: Jan 29 15:56 UTC
+"malloc_4.scalloc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/94 Testing: malloc_4.scalloc taint
+51/94 Test: malloc_4.scalloc taint
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "scalloc taint"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.scalloc taint" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc taint
+Randomness seeded to: 848717983
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+scalloc taint
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_scalloc.cpp:73
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_scalloc.cpp:85: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  33 == 1
+
+===============================================================================
+test cases:   1 |   0 passed | 1 failed
+assertions: 107 | 106 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.scalloc taint" end time: Jan 29 15:56 UTC
+"malloc_4.scalloc taint" time elapsed: 00:00:00
+----------------------------------------------------------
+
+52/94 Testing: malloc_4.scalloc 0 size
+52/94 Test: malloc_4.scalloc 0 size
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "scalloc 0 size"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.scalloc 0 size" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc 0 size
+Randomness seeded to: 1131003793
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+scalloc 0 size
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_scalloc.cpp:113
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_scalloc.cpp:120: FAILED:
+  REQUIRE( after == base )
+with expansion:
+  0x000055f34e000000 == 0x000055f34db6e000
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.scalloc 0 size" end time: Jan 29 15:56 UTC
+"malloc_4.scalloc 0 size" time elapsed: 00:00:00
+----------------------------------------------------------
+
+53/94 Testing: malloc_4.scalloc Max size num
+53/94 Test: malloc_4.scalloc Max size num
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "scalloc Max size num"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.scalloc Max size num" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc Max size num
+Randomness seeded to: 53214497
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+scalloc Max size num
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_scalloc.cpp:131
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_scalloc.cpp:138: FAILED:
+  REQUIRE( 0 == (size_t)after - (size_t)base )
+with expansion:
+  0 == 6307840 (0x604000)
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.scalloc Max size num" end time: Jan 29 15:56 UTC
+"malloc_4.scalloc Max size num" time elapsed: 00:00:00
+----------------------------------------------------------
+
+54/94 Testing: malloc_4.scalloc Max size size
+54/94 Test: malloc_4.scalloc Max size size
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "scalloc Max size size"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.scalloc Max size size" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc Max size size
+Randomness seeded to: 528138474
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+scalloc Max size size
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_scalloc.cpp:154
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_scalloc.cpp:161: FAILED:
+  REQUIRE( 0 == (size_t)after - (size_t)base )
+with expansion:
+  0 == 7426048 (0x715000)
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.scalloc Max size size" end time: Jan 29 15:56 UTC
+"malloc_4.scalloc Max size size" time elapsed: 00:00:00
+----------------------------------------------------------
+
+55/94 Testing: malloc_4.scalloc Max size both
+55/94 Test: malloc_4.scalloc Max size both
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "scalloc Max size both"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.scalloc Max size both" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: scalloc Max size both
+Randomness seeded to: 1168267428
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+scalloc Max size both
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_scalloc.cpp:177
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_scalloc.cpp:184: FAILED:
+  REQUIRE( 0 == (size_t)after - (size_t)base )
+with expansion:
+  0 == 4636672 (0x46c000)
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.scalloc Max size both" end time: Jan 29 15:56 UTC
+"malloc_4.scalloc Max size both" time elapsed: 00:00:00
+----------------------------------------------------------
+
+56/94 Testing: malloc_4.Split block
+56/94 Test: malloc_4.Split block
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Split block"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Split block" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Split block
+Randomness seeded to: 3165175288
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Split block
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:40
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:46: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  40 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Split block" end time: Jan 29 15:56 UTC
+"malloc_4.Split block" time elapsed: 00:00:00
+----------------------------------------------------------
+
+57/94 Testing: malloc_4.Split block under threshold
+57/94 Test: malloc_4.Split block under threshold
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Split block under threshold"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Split block under threshold" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Split block under threshold
+Randomness seeded to: 230727268
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Split block under threshold
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:64
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:70: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  41 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Split block under threshold" end time: Jan 29 15:56 UTC
+"malloc_4.Split block under threshold" time elapsed: 00:00:00
+----------------------------------------------------------
+
+58/94 Testing: malloc_4.Split block threshold
+58/94 Test: malloc_4.Split block threshold
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Split block threshold"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Split block threshold" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Split block threshold
+Randomness seeded to: 2861092493
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Split block threshold
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:88
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:94: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  41 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Split block threshold" end time: Jan 29 15:56 UTC
+"malloc_4.Split block threshold" time elapsed: 00:00:00
+----------------------------------------------------------
+
+59/94 Testing: malloc_4.Merge with prev block
+59/94 Test: malloc_4.Merge with prev block
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Merge with prev block"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Merge with prev block" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Merge with prev block
+Randomness seeded to: 3672144884
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Merge with prev block
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:112
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:118: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Merge with prev block" end time: Jan 29 15:56 UTC
+"malloc_4.Merge with prev block" time elapsed: 00:00:00
+----------------------------------------------------------
+
+60/94 Testing: malloc_4.Merge with prev block pad
+60/94 Test: malloc_4.Merge with prev block pad
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Merge with prev block pad"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Merge with prev block pad" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Merge with prev block pad
+Randomness seeded to: 640596669
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Merge with prev block pad
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:136
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:143: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Merge with prev block pad" end time: Jan 29 15:56 UTC
+"malloc_4.Merge with prev block pad" time elapsed: 00:00:00
+----------------------------------------------------------
+
+61/94 Testing: malloc_4.Merge with next block
+61/94 Test: malloc_4.Merge with next block
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Merge with next block"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Merge with next block" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Merge with next block
+Randomness seeded to: 3701297182
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Merge with next block
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:179
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:185: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Merge with next block" end time: Jan 29 15:56 UTC
+"malloc_4.Merge with next block" time elapsed: 00:00:00
+----------------------------------------------------------
+
+62/94 Testing: malloc_4.Merge with next block pad
+62/94 Test: malloc_4.Merge with next block pad
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Merge with next block pad"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Merge with next block pad" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Merge with next block pad
+Randomness seeded to: 1016225545
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Merge with next block pad
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:203
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:210: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Merge with next block pad" end time: Jan 29 15:56 UTC
+"malloc_4.Merge with next block pad" time elapsed: 00:00:00
+----------------------------------------------------------
+
+63/94 Testing: malloc_4.Merge with both blocks
+63/94 Test: malloc_4.Merge with both blocks
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Merge with both blocks"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Merge with both blocks" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Merge with both blocks
+Randomness seeded to: 4186718695
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Merge with both blocks
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:246
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:252: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Merge with both blocks" end time: Jan 29 15:56 UTC
+"malloc_4.Merge with both blocks" time elapsed: 00:00:00
+----------------------------------------------------------
+
+64/94 Testing: malloc_4.Merge with both blocks pad
+64/94 Test: malloc_4.Merge with both blocks pad
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Merge with both blocks pad"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Merge with both blocks pad" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Merge with both blocks pad
+Randomness seeded to: 3565823602
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Merge with both blocks pad
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:281
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_split_and_merge.cpp:288: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Merge with both blocks pad" end time: Jan 29 15:56 UTC
+"malloc_4.Merge with both blocks pad" time elapsed: 00:00:00
+----------------------------------------------------------
+
+65/94 Testing: malloc_4.realloc
+65/94 Test: malloc_4.realloc
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "realloc"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.realloc" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: realloc
+Randomness seeded to: 1598115232
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+realloc
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc.cpp:40
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc.cpp:53: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.realloc" end time: Jan 29 15:56 UTC
+"malloc_4.realloc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+66/94 Testing: malloc_4.realloc shrink
+66/94 Test: malloc_4.realloc shrink
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "realloc shrink"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.realloc shrink" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: realloc shrink
+Randomness seeded to: 2439530085
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+realloc shrink
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc.cpp:72
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc.cpp:85: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  41 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.realloc shrink" end time: Jan 29 15:56 UTC
+"malloc_4.realloc shrink" time elapsed: 00:00:00
+----------------------------------------------------------
+
+67/94 Testing: malloc_4.srealloc Max size
+67/94 Test: malloc_4.srealloc Max size
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc Max size"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc Max size" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc Max size
+Randomness seeded to: 2128756342
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc Max size
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc.cpp:104
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc.cpp:111: FAILED:
+  REQUIRE( 0 == (size_t)after - (size_t)base )
+with expansion:
+  0 == 4497408 (0x44a000)
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc Max size" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc Max size" time elapsed: 00:00:00
+----------------------------------------------------------
+
+68/94 Testing: malloc_4.srealloc case a
+68/94 Test: malloc_4.srealloc case a
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case a"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case a" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case a
+Randomness seeded to: 1700038403
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case a
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:58
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:65: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case a" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case a" time elapsed: 00:00:00
+----------------------------------------------------------
+
+69/94 Testing: malloc_4.srealloc case a split
+69/94 Test: malloc_4.srealloc case a split
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case a split"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case a split" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case a split
+Randomness seeded to: 3769250920
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case a split
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:98
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:105: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  41 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case a split" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case a split" time elapsed: 00:00:00
+----------------------------------------------------------
+
+70/94 Testing: malloc_4.srealloc case a mmap
+70/94 Test: malloc_4.srealloc case a mmap
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case a mmap"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case a mmap" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case a mmap
+Randomness seeded to: 970575405
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case a mmap
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:121
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:128: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  33 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case a mmap" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case a mmap" time elapsed: 00:00:00
+----------------------------------------------------------
+
+71/94 Testing: malloc_4.srealloc case b
+71/94 Test: malloc_4.srealloc case b
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case b"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case b" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case b
+Randomness seeded to: 61938284
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case b
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:151
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:162: FAILED:
+  REQUIRE( _num_allocated_blocks() == 3 )
+with expansion:
+  43 == 3
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 9 | 8 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case b" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case b" time elapsed: 00:00:00
+----------------------------------------------------------
+
+72/94 Testing: malloc_4.srealloc case b metadata
+72/94 Test: malloc_4.srealloc case b metadata
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case b metadata"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case b metadata" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case b metadata
+Randomness seeded to: 199706167
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case b metadata
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:190
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:201: FAILED:
+  REQUIRE( _num_allocated_blocks() == 3 )
+with expansion:
+  43 == 3
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 9 | 8 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case b metadata" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case b metadata" time elapsed: 00:00:00
+----------------------------------------------------------
+
+73/94 Testing: malloc_4.srealloc case b split
+73/94 Test: malloc_4.srealloc case b split
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case b split"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case b split" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case b split
+Randomness seeded to: 2280555346
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case b split
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:222
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:233: FAILED:
+  REQUIRE( _num_allocated_blocks() == 3 )
+with expansion:
+  42 == 3
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 9 | 8 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case b split" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case b split" time elapsed: 00:00:00
+----------------------------------------------------------
+
+74/94 Testing: malloc_4.srealloc case b wilderness
+74/94 Test: malloc_4.srealloc case b wilderness
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case b wilderness"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case b wilderness" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case b wilderness
+Randomness seeded to: 350330873
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case b wilderness
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:255
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:264: FAILED:
+  REQUIRE( _num_allocated_blocks() == 2 )
+with expansion:
+  42 == 2
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 8 | 7 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case b wilderness" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case b wilderness" time elapsed: 00:00:00
+----------------------------------------------------------
+
+75/94 Testing: malloc_4.srealloc case b wilderness 2
+75/94 Test: malloc_4.srealloc case b wilderness 2
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case b wilderness 2"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case b wilderness 2" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case b wilderness 2
+Randomness seeded to: 312785584
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case b wilderness 2
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:284
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:293: FAILED:
+  REQUIRE( _num_allocated_blocks() == 2 )
+with expansion:
+  42 == 2
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 8 | 7 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case b wilderness 2" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case b wilderness 2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+76/94 Testing: malloc_4.srealloc case c
+76/94 Test: malloc_4.srealloc case c
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case c"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case c" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case c
+Randomness seeded to: 2524008026
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case c
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:313
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:320: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  42 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case c" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case c" time elapsed: 00:00:00
+----------------------------------------------------------
+
+77/94 Testing: malloc_4.srealloc case c 2
+77/94 Test: malloc_4.srealloc case c 2
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case c 2"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case c 2" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case c 2
+Randomness seeded to: 2874078183
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case c 2
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:336
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:345: FAILED:
+  REQUIRE( _num_allocated_blocks() == 2 )
+with expansion:
+  42 == 2
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 8 | 7 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case c 2" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case c 2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+78/94 Testing: malloc_4.srealloc case d
+78/94 Test: malloc_4.srealloc case d
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case d"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case d" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case d
+Randomness seeded to: 712973
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case d
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:365
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:376: FAILED:
+  REQUIRE( _num_allocated_blocks() == 3 )
+with expansion:
+  43 == 3
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 9 | 8 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case d" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case d" time elapsed: 00:00:00
+----------------------------------------------------------
+
+79/94 Testing: malloc_4.srealloc case d metadata
+79/94 Test: malloc_4.srealloc case d metadata
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case d metadata"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case d metadata" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case d metadata
+Randomness seeded to: 1780941055
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case d metadata
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:407
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:418: FAILED:
+  REQUIRE( _num_allocated_blocks() == 3 )
+with expansion:
+  43 == 3
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 9 | 8 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case d metadata" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case d metadata" time elapsed: 00:00:00
+----------------------------------------------------------
+
+80/94 Testing: malloc_4.srealloc case d split
+80/94 Test: malloc_4.srealloc case d split
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case d split"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case d split" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case d split
+Randomness seeded to: 1655773448
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case d split
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:442
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:453: FAILED:
+  REQUIRE( _num_allocated_blocks() == 3 )
+with expansion:
+  42 == 3
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 9 | 8 passed | 1 failed
+
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case d split" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case d split" time elapsed: 00:00:00
+----------------------------------------------------------
+
+81/94 Testing: malloc_4.srealloc case e
+81/94 Test: malloc_4.srealloc case e
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case e"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case e" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case e
+Randomness seeded to: 1328319692
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case e
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:478
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:495: FAILED:
+  REQUIRE( _num_allocated_blocks() == 5 )
+with expansion:
+  45 == 5
+
+===============================================================================
+test cases:  1 |  0 passed | 1 failed
+assertions: 11 | 10 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case e" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case e" time elapsed: 00:00:00
+----------------------------------------------------------
+
+82/94 Testing: malloc_4.srealloc case e no pad
+82/94 Test: malloc_4.srealloc case e no pad
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case e no pad"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case e no pad" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case e no pad
+Randomness seeded to: 556450278
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case e no pad
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:521
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:536: FAILED:
+  REQUIRE( _num_allocated_blocks() == 4 )
+with expansion:
+  43 == 4
+
+===============================================================================
+test cases:  1 | 1 failed
+assertions: 10 | 9 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case e no pad" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case e no pad" time elapsed: 00:00:00
+----------------------------------------------------------
+
+83/94 Testing: malloc_4.srealloc case e split
+83/94 Test: malloc_4.srealloc case e split
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case e split"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case e split" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case e split
+Randomness seeded to: 2546656007
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case e split
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:561
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:579: FAILED:
+  REQUIRE( _num_allocated_blocks() == 5 )
+with expansion:
+  43 == 5
+
+===============================================================================
+test cases:  1 |  0 passed | 1 failed
+assertions: 11 | 10 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case e split" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case e split" time elapsed: 00:00:00
+----------------------------------------------------------
+
+84/94 Testing: malloc_4.srealloc case fi
+84/94 Test: malloc_4.srealloc case fi
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case fi"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case fi" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case fi
+Randomness seeded to: 2801573843
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case fi
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:605
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:620: FAILED:
+  REQUIRE( _num_allocated_blocks() == 4 )
+with expansion:
+  43 == 4
+
+===============================================================================
+test cases:  1 | 1 failed
+assertions: 10 | 9 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case fi" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case fi" time elapsed: 00:00:00
+----------------------------------------------------------
+
+85/94 Testing: malloc_4.srealloc case fii
+85/94 Test: malloc_4.srealloc case fii
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case fii"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case fii" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case fii
+Randomness seeded to: 1080302508
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case fii
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:645
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:660: FAILED:
+  REQUIRE( _num_allocated_blocks() == 4 )
+with expansion:
+  43 == 4
+
+===============================================================================
+test cases:  1 | 1 failed
+assertions: 10 | 9 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case fii" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case fii" time elapsed: 00:00:00
+----------------------------------------------------------
+
+86/94 Testing: malloc_4.srealloc case g
+86/94 Test: malloc_4.srealloc case g
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case g"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case g" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case g
+Randomness seeded to: 470224801
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case g
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:688
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:706: FAILED:
+  REQUIRE( _num_allocated_blocks() == 5 )
+with expansion:
+  44 == 5
+
+===============================================================================
+test cases:  1 |  0 passed | 1 failed
+assertions: 11 | 10 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case g" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case g" time elapsed: 00:00:00
+----------------------------------------------------------
+
+87/94 Testing: malloc_4.srealloc case h
+87/94 Test: malloc_4.srealloc case h
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "srealloc case h"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.srealloc case h" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: srealloc case h
+Randomness seeded to: 2018045002
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+srealloc case h
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:732
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_3_test_srealloc_cases.cpp:750: FAILED:
+  REQUIRE( _num_allocated_blocks() == 5 )
+with expansion:
+  44 == 5
+
+===============================================================================
+test cases:  1 |  0 passed | 1 failed
+assertions: 11 | 10 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.srealloc case h" end time: Jan 29 15:56 UTC
+"malloc_4.srealloc case h" time elapsed: 00:00:00
+----------------------------------------------------------
+
+88/94 Testing: malloc_4.Huge pages smalloc
+88/94 Test: malloc_4.Huge pages smalloc
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Huge pages smalloc"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Huge pages smalloc" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Huge pages smalloc
+Randomness seeded to: 1450745481
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Huge pages smalloc
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:74
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:81: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  33 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 5 | 4 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Huge pages smalloc" end time: Jan 29 15:56 UTC
+"malloc_4.Huge pages smalloc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+89/94 Testing: malloc_4.Huge pages smalloc realloc
+89/94 Test: malloc_4.Huge pages smalloc realloc
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Huge pages smalloc realloc"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Huge pages smalloc realloc" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Huge pages smalloc realloc
+Randomness seeded to: 2074459765
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Huge pages smalloc realloc
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:100
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:107: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  33 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 5 | 4 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Huge pages smalloc realloc" end time: Jan 29 15:56 UTC
+"malloc_4.Huge pages smalloc realloc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+90/94 Testing: malloc_4.Huge pages scalloc
+90/94 Test: malloc_4.Huge pages scalloc
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Huge pages scalloc"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Huge pages scalloc" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Huge pages scalloc
+Randomness seeded to: 1659939348
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Huge pages scalloc
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:127
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:134: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  33 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 5 | 4 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Huge pages scalloc" end time: Jan 29 15:56 UTC
+"malloc_4.Huge pages scalloc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+91/94 Testing: malloc_4.Huge pages scalloc realloc
+91/94 Test: malloc_4.Huge pages scalloc realloc
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Huge pages scalloc realloc"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Huge pages scalloc realloc" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Huge pages scalloc realloc
+Randomness seeded to: 2330696007
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Huge pages scalloc realloc
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:153
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:160: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  33 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 5 | 4 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Huge pages scalloc realloc" end time: Jan 29 15:56 UTC
+"malloc_4.Huge pages scalloc realloc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+92/94 Testing: malloc_4.Dynamic mmap
+92/94 Test: malloc_4.Dynamic mmap
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Dynamic mmap"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Dynamic mmap" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Dynamic mmap
+Randomness seeded to: 1991028475
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Dynamic mmap
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:175
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:181: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  33 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Dynamic mmap" end time: Jan 29 15:56 UTC
+"malloc_4.Dynamic mmap" time elapsed: 00:00:00
+----------------------------------------------------------
+
+93/94 Testing: malloc_4.Dynamic mmap 2
+93/94 Test: malloc_4.Dynamic mmap 2
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Dynamic mmap 2"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Dynamic mmap 2" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Dynamic mmap 2
+Randomness seeded to: 1039458823
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Dynamic mmap 2
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:198
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:204: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  33 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Dynamic mmap 2" end time: Jan 29 15:56 UTC
+"malloc_4.Dynamic mmap 2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+94/94 Testing: malloc_4.Dynamic mmap threshold max
+94/94 Test: malloc_4.Dynamic mmap threshold max
+Command: "/home/student/tests_for_hw4/build/tests/malloc_4_test" "Dynamic mmap threshold max"
+Directory: /home/student/tests_for_hw4/build/tests
+"malloc_4.Dynamic mmap threshold max" start time: Jan 29 15:56 UTC
+Output:
+----------------------------------------------------------
+Filters: Dynamic mmap threshold max
+Randomness seeded to: 1129164266
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+malloc_4_test is a Catch2 v3.0.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Dynamic mmap threshold max
+-------------------------------------------------------------------------------
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:221
+...............................................................................
+
+/home/student/tests_for_hw4/tests/malloc_4_test.cpp:227: FAILED:
+  REQUIRE( _num_allocated_blocks() == 1 )
+with expansion:
+  33 == 1
+
+===============================================================================
+test cases: 1 | 1 failed
+assertions: 7 | 6 passed | 1 failed
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"malloc_4.Dynamic mmap threshold max" end time: Jan 29 15:56 UTC
+"malloc_4.Dynamic mmap threshold max" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jan 29 15:56 UTC
